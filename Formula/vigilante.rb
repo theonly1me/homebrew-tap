@@ -5,23 +5,23 @@ class Vigilante < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/theonly1me/vigilante/releases/download/v0.3.2/vigilante-aarch64-apple-darwin.tar.gz"
-      sha256 "5403448a6a37f452bc2a3a8d93d4a08b8767b342ccff33dcb5e5f714b7db948e"
+      url "https://github.com/theonly1me/vigilante/releases/download/v0.3.3/vigilante-aarch64-apple-darwin.tar.gz"
+      sha256 "37f7d398daed8ed075f68145952476908c9b24de6a9c71144e8bd884ec9932c5"
     end
     on_intel do
-      url "https://github.com/theonly1me/vigilante/releases/download/v0.3.2/vigilante-x86_64-apple-darwin.tar.gz"
-      sha256 "8e902931cf727c20cdc2bc9efebad064804df337f30370b8799424ee7f04424e"
+      url "https://github.com/theonly1me/vigilante/releases/download/v0.3.3/vigilante-x86_64-apple-darwin.tar.gz"
+      sha256 "902faf3c900fc87990ec4ac5b2547afcbb3cc4d97d7c337d2cdeee343e5b3c98"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/theonly1me/vigilante/releases/download/v0.3.2/vigilante-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "85276932adc3cce7889d83322af06f0655ced15583d291893e3fa0959378bca0"
+      url "https://github.com/theonly1me/vigilante/releases/download/v0.3.3/vigilante-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f6362e4cda39741c1773a6698299b08d6dd91ec428fa8678b772d71f05392c0a"
     end
     on_intel do
-      url "https://github.com/theonly1me/vigilante/releases/download/v0.3.2/vigilante-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a86166160d86ff056eb3813285619f18eee42d64bab71ecd269ec55fae9f3d27"
+      url "https://github.com/theonly1me/vigilante/releases/download/v0.3.3/vigilante-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ddbbc1c5b83344cbb12159325d729f5ef20e8fbe478fc4be5ee0e5d35af512e2"
     end
   end
 
